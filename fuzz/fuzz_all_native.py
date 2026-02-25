@@ -8,6 +8,8 @@ import subprocess
 import sys
 import time
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(
         formatter_class=argparse.RawDescriptionHelpFormatter,
